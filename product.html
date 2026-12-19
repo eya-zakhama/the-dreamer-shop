@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product | The Dreamer Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-page="product">
+<header>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html">The Dreamer Shop</a>
+      <a class="order-lg-3 ms-auto me-3" href="cart.html">Bag <span id="count" class="badge badge-count">0</span></a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-center" id="menu">
+        <div class="navbar-nav gap-lg-3">
+          <a class="nav-link active" href="shop.html">Shop all</a>
+          <a class="nav-link" href="index.html#vibes">Collections</a>
+          <a class="nav-link" href="index.html#trending">Bestsellers</a>
+          <a class="nav-link" href="#story">Our story</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="container">
+    <section class="row g-5">
+      <div class="col-lg-6"><div class="tile h-auto p-5"><img id="p-img" class="pic" src="images/candy.png" alt="Candy Pop Satin scrunchie"></div></div>
+      <div class="col-lg-6">
+        <h1 id="p-name">Candy Pop Satin</h1>
+        <p class="h3 price" id="p-price">$12.00</p>
+        <p>Ultra-glossy, with a cloud-soft grip. Holds your hair without the crease, and looks dreamy on your wrist too.</p>
+        <p class="small mb-1">Size</p>
+        <div class="d-flex gap-2 mb-3"><input class="btn-check" type="radio" name="size" id="Classic" value="Classic" checked><label class="btn btn-line" for="Classic">Classic</label></div>
+        <div class="d-flex gap-2 mb-4">
+          <button class="btn btn-line" id="less" aria-label="Fewer">−</button><span class="align-self-center" id="q">1</span><button class="btn btn-line" id="more" aria-label="More">+</button>
+          <button class="btn btn-pink flex-grow-1" id="buy">Add to bag</button>
+        </div>
+      <details class="border-top py-3"><summary>Details</summary><p class="mt-2 mb-0">Handmade satin-finish scrunchie with soft elastic.</p></details>
+      <details class="border-top py-3"><summary>Care</summary><p class="mt-2 mb-0">Hand wash cold and air dry.</p></details>
+      <details class="border-top py-3"><summary>Shipping &amp; returns</summary><p class="mt-2 mb-0">Free shipping over $40. 30-day returns.</p></details>
+      </div>
+    </section>
+    <section>
+    <p class="script">Complete the look</p>
+    <h2 class="mb-4">You may also love</h2>
+    <div class="row g-3 g-lg-4">
+      <div class="col-6 col-lg-3" data-type="silk" data-price="14" data-order="2">
+        <div class="tile h-auto p-3 position-relative">
+          <span class="tag">BEST</span>
+          <a href="product.html?id=2&amp;name=Rose%20Garden&amp;price=14&amp;img=rose"><img class="pic" src="images/rose.png" alt="Rose Garden scrunchie"></a>
+        </div>
+        <div class="d-flex justify-content-between align-items-center pt-2">
+          <div><b class="small">Rose Garden</b><div class="price">$14.00</div></div>
+          <button class="btn btn-pink plus" data-add data-id="2" data-name="Rose Garden" data-price="14" data-img="rose" aria-label="Add Rose Garden to bag">+</button>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3" data-type="satin" data-price="12" data-order="1">
+        <div class="tile h-auto p-3 position-relative">
+          <span class="tag">SOFT</span>
+          <a href="product.html?id=1&amp;name=Blush%20Cloud&amp;price=12&amp;img=blush"><img class="pic" src="images/blush.png" alt="Blush Cloud scrunchie"></a>
+        </div>
+        <div class="d-flex justify-content-between align-items-center pt-2">
+          <div><b class="small">Blush Cloud</b><div class="price">$12.00</div></div>
+          <button class="btn btn-pink plus" data-add data-id="1" data-name="Blush Cloud" data-price="12" data-img="blush" aria-label="Add Blush Cloud to bag">+</button>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3" data-type="silk" data-price="14" data-order="3">
+        <div class="tile h-auto p-3 position-relative">
+          <span class="tag">HOT</span>
+          <a href="product.html?id=3&amp;name=Berry%20Bliss&amp;price=14&amp;img=berry"><img class="pic" src="images/berry.png" alt="Berry Bliss scrunchie"></a>
+        </div>
+        <div class="d-flex justify-content-between align-items-center pt-2">
+          <div><b class="small">Berry Bliss</b><div class="price">$14.00</div></div>
+          <button class="btn btn-pink plus" data-add data-id="3" data-name="Berry Bliss" data-price="14" data-img="berry" aria-label="Add Berry Bliss to bag">+</button>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3" data-type="satin" data-price="12" data-order="5">
+        <div class="tile h-auto p-3 position-relative">
+          <span class="tag">NEW</span>
+          <a href="product.html?id=5&amp;name=Pearl%20Whisper&amp;price=12&amp;img=pearl"><img class="pic" src="images/pearl.png" alt="Pearl Whisper scrunchie"></a>
+        </div>
+        <div class="d-flex justify-content-between align-items-center pt-2">
+          <div><b class="small">Pearl Whisper</b><div class="price">$12.00</div></div>
+          <button class="btn btn-pink plus" data-add data-id="5" data-name="Pearl Whisper" data-price="12" data-img="pearl" aria-label="Add Pearl Whisper to bag">+</button>
+        </div>
+      </div>
+    </div>
+    </section>
+  </div>
+</main>
+<footer id="story">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-5 mb-3"><h3>The Dreamer Shop</h3><p class="script">Scrunchies. Dreams. You.</p><p>Satin scrunchies made for your softest, most main-character days. Handmade with love in Tunisia.</p></div>
+        <div class="col-6 col-md-2"><h3 class="h6">Shop</h3><ul class="list-unstyled small"><li><a class="text-body" href="#">All scrunchies</a></li><li><a class="text-body" href="#">New in</a></li><li><a class="text-body" href="#">Bestsellers</a></li><li><a class="text-body" href="#">Gift sets</a></li></ul></div>
+        <div class="col-6 col-md-2"><h3 class="h6">Help</h3><ul class="list-unstyled small"><li><a class="text-body" href="#">Shipping</a></li><li><a class="text-body" href="#">Returns</a></li><li><a class="text-body" href="#">Size &amp; care</a></li><li><a class="text-body" href="#">Contact us</a></li></ul></div>
+        <div class="col-6 col-md-2"><h3 class="h6">Follow</h3><ul class="list-unstyled small"><li><a class="text-body" href="#">Instagram</a></li><li><a class="text-body" href="#">TikTok</a></li><li><a class="text-body" href="#">Pinterest</a></li></ul></div>
+    </div>
+    <small>© 2026 The Dreamer Shop. Made with dreams.</small>
+  </div>
+</footer>
+<aside class="buddy" aria-label="Dreamer Buddy">
+  <p class="buddy-bubble" role="status">This one is SO cute! Want to add it to your bag?</p>
+  <button type="button" class="buddy-btn" aria-label="Show or hide Dreamer Buddy’s message"><img src="images/buddy-wink.png" alt="" width="114" height="123"></button>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

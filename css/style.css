@@ -1,0 +1,295 @@
+/* =========================
+   Theme tokens
+   ========================= */
+:root {
+  --bg: #fff7fa;
+  --soft: #fce4ec;
+  --mid: #f5b7ce;
+  --pink: #e98cb4;
+  --deep: #c96a9c;
+  --plum: #9c4678;
+  --grad: linear-gradient(100deg, var(--pink), var(--deep));
+}
+
+/* =========================
+   Base
+   ========================= */
+body {
+  background: var(--bg);
+  color: #43323c;
+  font: 400 0.9rem/1.6 Poppins, sans-serif;
+}
+
+a {
+  color: var(--deep);
+  text-decoration: none;
+}
+
+section {
+  padding: 2.5rem 0;
+}
+
+/* =========================
+   Typography
+   ========================= */
+h1,
+h2,
+h3,
+.brand {
+  color: var(--plum);
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+}
+
+.script {
+  margin: 0;
+  color: var(--deep);
+  font: 500 1.6rem Caveat, cursive;
+}
+
+.price {
+  color: var(--deep);
+  font-weight: 600;
+}
+
+/* =========================
+   Buttons
+   ========================= */
+.btn {
+  padding: 0.6rem 1.4rem;
+  border-radius: 50rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.btn-pink {
+  border: 0;
+  background: var(--grad);
+  color: #fff;
+}
+
+.btn-pink:hover,
+.btn-pink:focus-visible {
+  color: #fff;
+  filter: brightness(0.93);
+}
+
+.btn-line {
+  border: 1px solid var(--deep);
+  background: #fff;
+  color: var(--deep);
+}
+
+.btn-line:hover,
+.btn-check:checked + .btn-line,
+.btn-line.active {
+  border-color: var(--deep);
+  background: var(--deep);
+  color: #fff;
+}
+
+.plus {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+/* =========================
+   Navigation
+   ========================= */
+.navbar {
+  background: #fff;
+}
+
+.nav-link:hover {
+  color: var(--deep);
+}
+
+.badge-count {
+  background: var(--deep);
+  font-size: 0.6rem;
+}
+
+/* =========================
+   Hero
+   ========================= */
+.hero {
+  background: linear-gradient(160deg, var(--soft), var(--pink) 75%);
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+}
+
+.hero img {
+  max-width: 100%;
+  max-height: 460px;
+}
+
+/* =========================
+   Cards & content blocks
+   ========================= */
+.tile {
+  display: block;
+  height: 100%;
+  padding: 1.5rem;
+  border-radius: 24px;
+  background: var(--soft);
+}
+
+.pic {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 0.15rem 0.7rem;
+  border-radius: 50rem;
+  background: var(--deep);
+  color: #fff;
+  font-size: 0.65rem;
+}
+
+.panel {
+  padding: 1.6rem;
+  border: 1px solid var(--mid);
+  border-radius: 24px;
+  background: #fff;
+}
+
+.banner {
+  padding: 2.5rem;
+  border-radius: 28px;
+  background: var(--grad);
+  color: #fff;
+}
+
+.banner h2,
+.banner .script {
+  color: #fff;
+}
+
+/* =========================
+   Forms & feedback
+   ========================= */
+.form-control {
+  padding: 0.7rem 1rem;
+  border-color: var(--mid);
+  border-radius: 14px;
+}
+
+.form-control:focus,
+.form-check-input:focus,
+.btn:focus-visible {
+  border-color: var(--deep);
+  box-shadow: 0 0 0 0.2rem #e98cb455;
+}
+
+.form-check-input:checked {
+  border-color: var(--deep);
+  background-color: var(--deep);
+}
+
+.progress-bar {
+  background: var(--grad);
+}
+
+/* =========================
+   Footer
+   ========================= */
+footer {
+  margin-top: 2rem;
+  padding: 3rem 0;
+  background: var(--soft);
+}
+
+/* =========================
+   Dreamer Buddy
+   ========================= */
+.buddy {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  pointer-events: none;
+}
+
+.buddy > * {
+  pointer-events: auto;
+}
+
+.buddy-btn {
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  line-height: 0;
+  cursor: pointer;
+  filter: drop-shadow(0 6px 8px #c96a9c40);
+}
+
+.buddy-btn img {
+  width: clamp(76px, 10vw, 114px);
+  height: auto;
+  transition: transform 0.2s;
+}
+
+.buddy-btn:hover img {
+  transform: translateY(-3px) rotate(-3deg);
+}
+
+.buddy-bubble {
+  position: relative;
+  max-width: 230px;
+  margin: 0 8px 14px 0;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--mid);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 4px 14px #e98cb433;
+  color: var(--plum);
+  font: 500 1.15rem/1.25 Caveat, cursive;
+}
+
+.buddy-bubble::after {
+  content: "";
+  position: absolute;
+  right: 28px;
+  bottom: -8px;
+  width: 14px;
+  height: 14px;
+  border: solid var(--mid);
+  border-width: 0 1px 1px 0;
+  background: #fff;
+  transform: rotate(45deg);
+}
+
+.buddy.quiet .buddy-bubble {
+  display: none;
+}
+
+/* =========================
+   Responsive & motion
+   ========================= */
+@media (prefers-reduced-motion: reduce) {
+  .buddy-btn img {
+    transition: none;
+  }
+}
+
+@media (max-width: 575px) {
+  .buddy-bubble {
+    max-width: 170px;
+    font-size: 1rem;
+  }
+}

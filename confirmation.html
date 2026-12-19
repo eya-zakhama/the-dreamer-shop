@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order confirmed | The Dreamer Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-page="done">
+<header>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html">The Dreamer Shop</a>
+      <a class="order-lg-3 ms-auto me-3" href="cart.html">Bag <span id="count" class="badge badge-count">0</span></a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-center" id="menu">
+        <div class="navbar-nav gap-lg-3">
+          <a class="nav-link" href="shop.html">Shop all</a>
+          <a class="nav-link" href="index.html#vibes">Collections</a>
+          <a class="nav-link" href="index.html#trending">Bestsellers</a>
+          <a class="nav-link" href="#story">Our story</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="hero text-center py-5">
+    <img src="images/buddy-party.png" width="200" alt="" class="mb-3">
+    <p class="script">Order confirmed!</p>
+    <h1>You're officially a Dreamer</h1>
+    <p id="mail"></p>
+    <span class="btn btn-light">Order <b id="order-no"></b></span>
+  </div>
+  <div class="container"><section class="row g-4">
+    <div class="col-lg-7"><div class="panel">
+      <h2 class="h4">Your dreams are on the way</h2>
+      <div class="d-flex justify-content-between my-4"><span class="price">Confirmed ✓</span><span>Packed</span><span>Shipped</span><span>Delivered</span></div>
+      <a class="btn btn-line" href="shop.html">Keep shopping</a>
+    </div></div>
+    <div class="col-lg-5"><div class="panel"><h2 class="h4">Order recap</h2><div id="recap" class="mb-2"></div><hr><div class="d-flex justify-content-between mb-2"><span>Subtotal</span><span data-sum="sub"></span></div><div class="d-flex justify-content-between mb-2"><span>Shipping</span><span data-sum="ship"></span></div><div class="d-flex justify-content-between mb-2"><span>Dream Club discount</span><span data-sum="off"></span></div><hr><div class="d-flex justify-content-between"><h3 class="h4">Total</h3><span class="h4 price" data-sum="total"></span></div></div></div>
+  </section></div>
+</main>
+<footer id="story">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-5 mb-3"><h3>The Dreamer Shop</h3><p class="script">Scrunchies. Dreams. You.</p><p>Satin scrunchies made for your softest, most main-character days. Handmade with love in Tunisia.</p></div>
+        <div class="col-6 col-md-2"><h3 class="h6">Shop</h3><ul class="list-unstyled small"><li><a class="text-body" href="#">All scrunchies</a></li><li><a class="text-body" href="#">New in</a></li><li><a class="text-body" href="#">Bestsellers</a></li><li><a class="text-body" href="#">Gift sets</a></li></ul></div>
+        <div class="col-6 col-md-2"><h3 class="h6">Help</h3><ul class="list-unstyled small"><li><a class="text-body" href="#">Shipping</a></li><li><a class="text-body" href="#">Returns</a></li><li><a class="text-body" href="#">Size &amp; care</a></li><li><a class="text-body" href="#">Contact us</a></li></ul></div>
+        <div class="col-6 col-md-2"><h3 class="h6">Follow</h3><ul class="list-unstyled small"><li><a class="text-body" href="#">Instagram</a></li><li><a class="text-body" href="#">TikTok</a></li><li><a class="text-body" href="#">Pinterest</a></li></ul></div>
+    </div>
+    <small>© 2026 The Dreamer Shop. Made with dreams.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
