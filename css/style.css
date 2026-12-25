@@ -97,14 +97,57 @@ h3,
 }
 
 /* =========================
+   Search
+   ========================= */
+.search-form {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 380px;
+}
+
+.search-form .form-control {
+  min-width: 0;
+  height: auto;
+  padding: 0.4rem 0.9rem;
+  border-radius: 50rem;
+  font-size: 0.8rem;
+}
+
+.search-form .btn {
+  flex: none;
+  padding: 0.4rem 1rem;
+  font-size: 0.8rem;
+}
+
+/* =========================
    Navigation
    ========================= */
+header.sticky-top {
+  background: #fff;
+  z-index: 1030;
+}
+
 .navbar {
   background: #fff;
 }
 
 .nav-link:hover {
   color: var(--deep);
+}
+
+.bag-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  line-height: 1;
+  margin-left: 1rem;
+}
+
+.bag-icon {
+  display: block;
+  flex: 0 0 auto;
 }
 
 .badge-count {

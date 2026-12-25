@@ -6,7 +6,7 @@ A static storefront for a handmade satin scrunchie brand. It covers the full buy
 
 ## Features
 
-- **Browse and filter:** the shop page filters products by type and sorts by price or default order.
+- **Browse and filter:** the shop page searches scrunchies by name (live, and via `shop.html?q=...`), filters by type, and sorts by price or default order.
 - **Product page:** one template page that reads the product from the URL (`product.html?id=2&name=Rose%20Garden&price=14&img=rose`) and has a quantity picker.
 - **Shopping bag:** add items from any page. The bag lives in `localStorage`, so it survives reloads, and the header count stays in sync.
 - **Bag page:** change quantities, remove items, apply a promo code, and watch a free-shipping progress bar fill up.

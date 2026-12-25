@@ -1,3 +1,4 @@
+
 // One controller per page, picked by the <body data-page> value and run once by app.js.
 const pageControllers = {
   // Newsletter signup form: clears itself and shows a welcome toast with the promo code.
@@ -11,17 +12,39 @@ const pageControllers = {
     });
   },
 
-  // Product grid: filters cards by type and sorts them by price or default order.
+  // Product grid: searches by name, filters cards by type and sorts them by price or default order.
   shop() {
     const productList = select("#list");
     const sortSelect = select("#sort");
     const filterButtons = selectAll("[data-filter]");
+    const searchForm = select("#search");
+    const searchInput = select("#q");
+    const clearButton = select("#clear-search");
+    const emptyMessage = select("#empty");
 
     const productCards = selectAll("[data-type]", productList);
     let activeFilter = "all";
+    let activeQuery = "";
+
+    // Keeps the search term in the URL so results can be reloaded or shared.
+    const syncSearchUrl = () => {
+      const url = new URL(window.location.href);
+      if (activeQuery) {
+        url.searchParams.set("q", activeQuery);
+      } else {
+        url.searchParams.delete("q");
+      }
+      try {
+        window.history.replaceState(null, "", url);
+      } catch {
+        // Local files may not allow history updates; search still works without it.
+      }
+    };
 
     const renderProducts = () => {
       const sortDirection = Number(sortSelect.value);
+      const query = activeQuery.trim().toLowerCase();
+      let visibleCount = 0;
 
       productCards
         .sort((firstCard, secondCard) => {
@@ -32,10 +55,39 @@ const pageControllers = {
         })
         .forEach((card) => {
           const matchesFilter = activeFilter === "all" || card.dataset.type === activeFilter;
-          card.classList.toggle("d-none", !matchesFilter);
+          const matchesQuery = !query || (card.dataset.name || "").toLowerCase().includes(query);
+          const isVisible = matchesFilter && matchesQuery;
+
+          card.classList.toggle("d-none", !isVisible);
+          if (isVisible) visibleCount += 1;
           productList.append(card);
         });
+
+      emptyMessage.textContent = query
+        ? `No scrunchies found for “${activeQuery.trim()}”. Try another name or clear your search.`
+        : "No scrunchies match this filter.";
+      emptyMessage.classList.toggle("d-none", visibleCount > 0);
+      clearButton.classList.toggle("d-none", !searchInput.value);
     };
+
+    const applySearch = (value, updateUrl = true) => {
+      activeQuery = value;
+      if (searchInput.value !== value) searchInput.value = value;
+      if (updateUrl) syncSearchUrl();
+      renderProducts();
+    };
+
+    applySearch(new URLSearchParams(window.location.search).get("q") || "", false);
+
+    searchInput.addEventListener("input", () => applySearch(searchInput.value));
+    searchForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      applySearch(searchInput.value);
+    });
+    clearButton.addEventListener("click", () => {
+      applySearch("");
+      searchInput.focus();
+    });
 
     filterButtons.forEach((button) => {
       button.addEventListener("click", () => {

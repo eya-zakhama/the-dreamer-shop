@@ -39,6 +39,7 @@ buddyToggleButton.addEventListener("click", () => {
 syncCart();
 
 const initializePage = pageControllers[currentPage];
-
-initializePage();
+if (initializePage) {
+  initializePage();
+}
 
